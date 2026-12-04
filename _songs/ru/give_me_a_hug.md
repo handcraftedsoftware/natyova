@@ -1,4 +1,4 @@
- ---
+---
 title: Дай обниму
 year: 2025
 youtube_id: "T5xKlQWJSkY?si=aaFmNzNydXmL20AL"
