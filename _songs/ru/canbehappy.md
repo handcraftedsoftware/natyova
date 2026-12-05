@@ -1,7 +1,7 @@
 ---
 title: Можно быть счастливым
 year: 2026
-youtube_id: ""
+youtube_id: "8SvpsUuMvvw?si=g7S5vq5L2e04bzQl"
 yandex_url: "https://music.yandex.com/artist/24745165"
 deezer_url: "https://link.deezer.com/s/31vIaUANWoMkVUpEMIXog"
 spotify_url: "https://open.spotify.com/embed/artist/2aLg5dpsteTrO7w08lvOsy"
